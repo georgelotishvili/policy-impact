@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>User Guide — Policy Impact for Confluence</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="nav-wrap">
+      <a class="brand" href="index.html">
+        <img src="app-icon-144.png" alt="Policy Impact logo" />
+        <span>Policy Impact</span>
+      </a>
+      <nav>
+        <a href="index.html">Overview</a>
+        <a href="guide.html" class="active">User Guide</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="eula.html">EULA</a>
+        <a href="support.html">Support</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <article class="card">
+      <h1>User &amp; Administrator Guide</h1>
+      <p class="meta">Policy Impact for Confluence · Runs on Atlassian</p>
+
+      <p>Policy Impact appears in two places in Confluence Cloud: under every page title (<strong>Policy Impact</strong> dialog) and in the top menu under <strong>Apps &rarr; Policy Impact</strong> (<strong>My instructions to verify</strong>, <strong>Policies</strong>, and <strong>Personal data</strong>).</p>
+
+      <h2>1. Start Tracking a Policy Page</h2>
+      <ol>
+        <li>Open a published standard Confluence page (you must be the <strong>page owner</strong>, or a <strong>space administrator</strong> if the page has no active owner).</li>
+        <li>Under the page title, click <strong>Policy Impact</strong>.</li>
+        <li>Click <strong>Track this page as a policy</strong>. The live page version becomes your starting baseline.</li>
+      </ol>
+
+      <h2>2. Link Dependent Work Instructions</h2>
+      <ol>
+        <li>Open the <strong>Instructions</strong> tab inside the Policy Impact dialog.</li>
+        <li>Link instructions by pasting a Confluence <strong>page URL or page ID</strong>, or run a <strong>phrase search</strong> within a space to find pages mentioning the policy's title or rule text.</li>
+        <li>Each linked instruction's Confluence page owner becomes responsible automatically, or a manager can reassign to any active Confluence user.</li>
+        <li>Instruction page owners can also propose a link from their own page (<strong>Policy Impact &rarr; As an instruction &rarr; Choose a policy&hellip;</strong>) for the policy manager to confirm or reject.</li>
+      </ol>
+
+      <h2>3. Assess Policy Edits (Material vs. Editorial)</h2>
+      <ol>
+        <li>After a tracked policy page is edited (for example <code>v5 &rarr; v8</code>), opening <strong>Policy Impact</strong> highlights <strong>Unassessed change: v5 &rarr; v8</strong>.</li>
+        <li>Record the edit as <strong>Editorial only</strong> (leaves open tasks untouched) or as a <strong>Material change</strong> (select the last policy version that changed the rule and write a brief explanation up to 500 characters).</li>
+        <li><em>Optional:</em> tick <strong>Post @mention comment on each linked instruction</strong> to post a footer comment pointing responsible owners to <strong>My instructions to verify</strong>.</li>
+      </ol>
+
+      <h2>4. Verify Linked Instructions</h2>
+      <ol>
+        <li>Open <strong>Apps &rarr; Policy Impact &rarr; My instructions to verify</strong> (or click <strong>Policy Impact</strong> directly on the instruction page) and click <strong>Review</strong>.</li>
+        <li>Read the listed policy change(s) and check the live instruction page.</li>
+        <li>Choose <strong>I updated the instruction</strong> (accepted when the instruction's live version was published strictly after the policy version that changed the rule; for multi-change tasks updated after an earlier change, add a brief reason covering newer changes) or <strong>Checked, no change needed</strong> (requires a justification up to 1,000 characters).</li>
+        <li>Confirm that you checked the live instruction version against the listed changes and click <strong>Save answer</strong>.</li>
+      </ol>
+
+      <h2>5. History, CSV Exports &amp; Data Deletion</h2>
+      <ul>
+        <li><strong>History and export tab:</strong> click <strong>Show assessments</strong> to inspect every material and editorial assessment, or export single-snapshot RFC 4180 <strong>Status CSV</strong> and <strong>History CSV</strong> (paginated cleanly with <strong>Next part</strong> for large histories).</li>
+        <li><strong>Erase personal data:</strong> any user can erase their own account ID and authored free text under <strong>Apps &rarr; Policy Impact &rarr; Personal data</strong>. Confluence site administrators can erase another user's data on request.</li>
+        <li><strong>Delete all data of a policy:</strong> policy managers can permanently erase all links, assessments, verification answers, and history under <strong>History and export &rarr; Delete all data of this policy</strong> (run before permanently deleting a tracked Confluence page).</li>
+      </ul>
+
+      <h2>Permissions Summary</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Action</th>
+            <th>Viewer</th>
+            <th>Responsible Person</th>
+            <th>Instruction Owner</th>
+            <th>Policy Manager</th>
+            <th>Site Admin</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>View Policy Status, Assessments &amp; CSV*</td>
+            <td>Yes</td>
+            <td>Yes</td>
+            <td>Yes</td>
+            <td>Yes</td>
+            <td>If viewer</td>
+          </tr>
+          <tr>
+            <td>Propose Link from Own Instruction</td>
+            <td>No</td>
+            <td>No</td>
+            <td>Yes</td>
+            <td>If owns instruction</td>
+            <td>No</td>
+          </tr>
+          <tr>
+            <td>Answer Open Verification Task</td>
+            <td>No</td>
+            <td>Yes (needs view on both pages)</td>
+            <td>If responsible</td>
+            <td>If responsible</td>
+            <td>No</td>
+          </tr>
+          <tr>
+            <td>Track Policy, Assess, Link/Reassign, Delete Policy Data</td>
+            <td>No</td>
+            <td>No</td>
+            <td>No</td>
+            <td>Yes</td>
+            <td>If policy manager</td>
+          </tr>
+          <tr>
+            <td>Erase Own Personal Data</td>
+            <td>Yes</td>
+            <td>Yes</td>
+            <td>Yes</td>
+            <td>Yes</td>
+            <td>Yes</td>
+          </tr>
+          <tr>
+            <td>Erase Another Person's Personal Data</td>
+            <td>No</td>
+            <td>No</td>
+            <td>No</td>
+            <td>No</td>
+            <td>Yes</td>
+          </tr>
+        </tbody>
+      </table>
+      <p class="meta">*Restricted instruction pages stay hidden from readers who lack access to them — only status counts are shown, never page titles, people, or reasons.</p>
+
+      <h2>Limitations</h2>
+      <ul>
+        <li><strong>Confluence Live Docs</strong> are not supported because they edit without creating discrete page versions. Convert a Live Doc to a regular Confluence page before tracking or linking it.</li>
+        <li>Up to <strong>200 instructions</strong> can be linked per policy.</li>
+        <li>When a production subscription is inactive, the app switches to read-only mode while preserving CSV exports, personal data erasure, and policy data deletion.</li>
+      </ul>
+    </article>
+  </main>
+
+  <footer>
+    &copy; 2026 Naormala Apps (George Lotishvili) · Support: <a href="mailto:naormala@gmail.com">naormala@gmail.com</a>
+  </footer>
+</body>
+</html>

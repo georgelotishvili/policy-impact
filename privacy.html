@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Policy Impact for Confluence</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="nav-wrap">
+      <a class="brand" href="index.html">
+        <img src="app-icon-144.png" alt="Policy Impact logo" />
+        <span>Policy Impact</span>
+      </a>
+      <nav>
+        <a href="index.html">Overview</a>
+        <a href="guide.html">User Guide</a>
+        <a href="privacy.html" class="active">Privacy Policy</a>
+        <a href="eula.html">EULA</a>
+        <a href="support.html">Support</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <article class="card">
+      <h1>Privacy Policy — Policy Impact for Confluence</h1>
+      <p class="meta">Effective Date: December 2026 · Vendor: Naormala Apps (George Lotishvili) · Contact: <a href="mailto:naormala@gmail.com">naormala@gmail.com</a></p>
+
+      <h2>1. Overview &amp; &ldquo;Runs on Atlassian&rdquo; Architecture</h2>
+      <p>Policy Impact for Confluence is built 100% on the <strong>Atlassian Forge</strong> platform (UI Kit only) and qualifies for Atlassian's <strong>Runs on Atlassian</strong> program.</p>
+      <ul>
+        <li><strong>Zero External Servers:</strong> All application compute, hourly privacy maintenance, and storage run exclusively inside Atlassian's cloud infrastructure.</li>
+        <li><strong>Zero External Data Egress &amp; No AI:</strong> This app declares no external domains, makes no outbound requests to third-party servers or analytics services, and calls no AI service.</li>
+      </ul>
+
+      <h2>2. Data Processed and Stored</h2>
+      <p>To track policy changes, linked instructions, verification tasks, and audit history, the app stores only the following data inside your Confluence site's isolated Atlassian Forge storage (Custom Entities and Key-Value Storage):</p>
+      <ul>
+        <li><strong>Confluence Identifiers:</strong> Policy and instruction page IDs, space IDs, version numbers, version publication timestamps, and Atlassian Account IDs (<code>accountId</code>) of users who perform tracked actions.</li>
+        <li><strong>Workflow &amp; Audit Metadata:</strong> Assessment kind (<code>material</code> or <code>editorial</code>), assessed version ranges, change numbers, link statuses, assignment basis, verification decisions, optional <code>@mention</code> delivery status, and UTC timestamps.</li>
+        <li><strong>Short User-Entered Text:</strong> Policy change explanations (up to 500 characters) and verification justifications (up to 1,000 characters).</li>
+        <li><strong>Personal Data Register:</strong> An internal per-site register listing every policy or instruction location where an <code>accountId</code> is stored, enabling complete 7-day personal-data reporting and erasure.</li>
+      </ul>
+      <p><strong>What We Do NOT Store:</strong></p>
+      <ul>
+        <li>We do <strong>not</strong> store Confluence page body content.</li>
+        <li>We do <strong>not</strong> store display names, email addresses, avatars, passwords, or IP addresses. Names and avatars are rendered natively by Atlassian UI Kit components from Account IDs.</li>
+        <li>The app never edits Confluence page bodies (<code>write:confluence-content</code> is not requested). <code>write:comment:confluence</code> is used solely when a policy manager opts in to posting footer <code>@mention</code> comments.</li>
+      </ul>
+
+      <h2>3. Access Control &amp; Data Minimization</h2>
+      <ul>
+        <li>All Confluence REST API calls run strictly under <code>api.asUser()</code>, enforcing live Confluence site, space, and page restrictions.</li>
+        <li>Restricted instruction pages never expose titles, responsible people, or verification reasons to readers who lack view access to those pages, in either the UI or CSV exports.</li>
+      </ul>
+
+      <h2>4. Personal Data Reporting, Retention &amp; Erasure (GDPR)</h2>
+      <ul>
+        <li><strong>Automated Atlassian Reporting:</strong> An hourly Forge scheduled function reports stored Account IDs to Atlassian's Personal Data Reporting API (<code>report:personal-data</code>) every 7 days and automatically erases data of accounts Atlassian reports as closed.</li>
+        <li><strong>Self-Service &amp; Admin Erasure:</strong> Any user can erase their own personal data from <strong>Apps &rarr; Policy Impact &rarr; Personal data &rarr; Erase my data</strong>; Confluence site administrators can erase another account's data on request. Erasure replaces the <code>accountId</code> with <code>erased</code> and removes all authored free text while preserving anonymized compliance facts.</li>
+        <li><strong>Per-Policy Deletion:</strong> Policy managers can permanently delete all stored links, assessments, answers, and history of a policy under <strong>History and export &rarr; Delete all data of this policy</strong>. Run this before permanently deleting a tracked Confluence page.</li>
+        <li><strong>Post-Expiration Access:</strong> Reading, CSV exports, personal data erasure, and policy data deletion remain available even if a subscription expires or is inactive.</li>
+        <li><strong>App Uninstallation:</strong> Upon uninstalling the app, Atlassian manages Forge storage lifecycle and purges app storage under Atlassian's retention policies.</li>
+      </ul>
+
+      <h2>5. Security</h2>
+      <p>Data is encrypted in transit and at rest by Atlassian Cloud Forge infrastructure. Authorization, version checks, optimistic concurrency guards, and formula-safe RFC 4180 CSV escaping are enforced server-side.</p>
+
+      <h2>6. Changes &amp; Contact</h2>
+      <p>We may update this Privacy Policy to reflect product or legal changes. For privacy inquiries, data erasure assistance, or security reports, contact <a href="mailto:naormala@gmail.com">naormala@gmail.com</a>.</p>
+    </article>
+  </main>
+
+  <footer>
+    &copy; 2026 Naormala Apps (George Lotishvili) · <a href="mailto:naormala@gmail.com">naormala@gmail.com</a>
+  </footer>
+</body>
+</html>
