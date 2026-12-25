@@ -45,24 +45,26 @@
         <li>Instruction page owners can also propose a link from their own page (<strong>Policy Impact &rarr; As an instruction &rarr; Choose a policy&hellip;</strong>) for the policy manager to confirm or reject.</li>
       </ol>
 
-      <h2>3. Assess Policy Edits (Material vs. Editorial)</h2>
+      <h2>3. Assess Policy Edits or Start a Review on the Current Version</h2>
       <ol>
-        <li>After a tracked policy page is edited (for example <code>v5 &rarr; v8</code>), opening <strong>Policy Impact</strong> highlights <strong>Unassessed change: v5 &rarr; v8</strong>.</li>
-        <li>Record the edit as <strong>Editorial only</strong> (leaves open tasks untouched) or as a <strong>Material change</strong> (select the last policy version that changed the rule and write a brief explanation up to 500 characters).</li>
-        <li><em>Optional:</em> tick <strong>Post @mention comment on each linked instruction</strong> to post a footer comment pointing responsible owners to <strong>My instructions to verify</strong>.</li>
+        <li>After a tracked policy page is edited (for example <code>v5 &rarr; v8</code>), opening <strong>Policy Impact</strong> highlights <strong>This policy was edited: v5 &rarr; v8 is not assessed yet</strong> at the top of the <strong>Policy</strong> tab.</li>
+        <li>Record the edit as <strong>Editorial only</strong> (leaves open tasks untouched — if marked editorial by mistake, click <strong>Correct latest editorial assessment</strong> before any newer edit to reclassify it while keeping the original record in history) or as <strong>The working rule changed</strong> (select the last policy version that changed the rule and write a brief explanation up to 500 characters).</li>
+        <li><strong>Start review on current version:</strong> when all edits are already assessed (for example right after installing the app or for a periodic baseline check), click <strong>Start review on current vN</strong> to open verification tasks without editing the page. Claiming <strong>I updated the instruction</strong> requires a version published after the review started.</li>
+        <li><em>Optional:</em> tick the <code>@mention</code> comment option to post a footer comment pointing responsible owners to <strong>My instructions to verify</strong>. Email delivery for mentions is controlled by Confluence and may be suppressed on Confluence Cloud trial sites; <strong>My instructions to verify</strong> is always the primary task queue.</li>
       </ol>
 
       <h2>4. Verify Linked Instructions</h2>
       <ol>
-        <li>Open <strong>Apps &rarr; Policy Impact &rarr; My instructions to verify</strong> (or click <strong>Policy Impact</strong> directly on the instruction page) and click <strong>Review</strong>.</li>
-        <li>Read the listed policy change(s) and check the live instruction page.</li>
-        <li>Choose <strong>I updated the instruction</strong> (accepted when the instruction's live version was published strictly after the policy version that changed the rule; for multi-change tasks updated after an earlier change, add a brief reason covering newer changes) or <strong>Checked, no change needed</strong> (requires a justification up to 1,000 characters).</li>
-        <li>Confirm that you checked the live instruction version against the listed changes and click <strong>Save answer</strong>.</li>
+        <li>Open <strong>Apps &rarr; Policy Impact &rarr; My instructions to verify</strong> (or click <strong>Policy Impact</strong> directly on the instruction page, where linked instructions show <strong>Review and answer</strong> first) and click <strong>Review</strong>.</li>
+        <li>Read the listed policy change(s), any manager <strong>Recheck requested</strong> note, and check the live instruction page.</li>
+        <li>Choose <strong>I updated the instruction</strong> (accepted when published strictly after the policy version that changed the rule, after a current-version review started, or after a manager's recheck request) or <strong>Checked, no change needed</strong> (requires a justification up to 1,000 characters).</li>
+        <li>Confirm that you checked the live instruction version against the listed changes and click <strong>Record answer</strong>.</li>
       </ol>
 
-      <h2>5. History, CSV Exports &amp; Data Deletion</h2>
+      <h2>5. Rechecks, Audit Overview, CSV Exports &amp; Data Deletion</h2>
       <ul>
-        <li><strong>History and export tab:</strong> click <strong>Show assessments</strong> to inspect every material and editorial assessment, or export single-snapshot RFC 4180 <strong>Status CSV</strong> and <strong>History CSV</strong> (paginated cleanly with <strong>Next part</strong> for large histories).</li>
+        <li><strong>Changed since review &amp; Request recheck:</strong> verified instructions edited after review are flagged with <strong>Changed since review (vX &rarr; vY)</strong> in the policy dialog and in global <strong>Policies</strong> / <strong>My instructions to verify</strong> tables. Policy managers can click <strong>Request recheck</strong> on any verified instruction to reopen just that instruction while keeping prior answers in history.</li>
+        <li><strong>History and export tab:</strong> inspect the on-screen <strong>Verification overview</strong> table, click <strong>Show assessments</strong> to view every assessment, or export single-snapshot RFC 4180 <strong>Status CSV</strong> (including <code>Edited Since Verification</code> and <code>Policy Has Unassessed Edit</code>) and <strong>History CSV</strong> (including <code>Policy Title</code> and <code>Instruction Title</code>). People are exported as Atlassian Account IDs (no names or emails are stored).</li>
         <li><strong>Erase personal data:</strong> any user can erase their own account ID and authored free text under <strong>Apps &rarr; Policy Impact &rarr; Personal data</strong>. Confluence site administrators can erase another user's data on request.</li>
         <li><strong>Delete all data of a policy:</strong> policy managers can permanently erase all links, assessments, verification answers, and history under <strong>History and export &rarr; Delete all data of this policy</strong> (run before permanently deleting a tracked Confluence page).</li>
       </ul>
@@ -130,7 +132,7 @@
           </tr>
         </tbody>
       </table>
-      <p class="meta">*Restricted instruction pages stay hidden from readers who lack access to them — only status counts are shown, never page titles, people, or reasons.</p>
+      <p class="meta">*Viewers who can open the policy page but cannot access a restricted instruction page see an anonymous placeholder row with workflow status, verification decision, verified version number, and timestamp — never the restricted page's title, link, responsible person, verifier identity, or reason text. (Policy managers continue to see the responsible person so they can reassign tasks.)</p>
 
       <h2>Limitations</h2>
       <ul>
